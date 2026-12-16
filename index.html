@@ -2,14 +2,29 @@
 <style>
 *{box-sizing:border-box}body{margin:0 auto;width:min(1120px,92%);background:#f8f7f1;color:#172f63;font:16px/1.55 Arial,"Microsoft JhengHei",sans-serif}header,.row,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:10px}header{padding:20px 0;border-bottom:1px solid #d3d8d7}header b{font-size:22px;letter-spacing:-1px}small,footer{font-size:14px;color:#526480}button{font:inherit;font-weight:700;border:0;cursor:pointer;border-radius:14px;padding:11px 18px;color:#182f61;background:#ecf1f6}button:hover{filter:brightness(.95)}h1,h2,p{margin:0}h1{font-size:clamp(31px,3.6vw,54px);letter-spacing:-.04em;line-height:1.25;margin:28px 0 8px}p{color:#485a74}nav{margin:22px 0 14px;display:grid;grid-template-columns:repeat(6,1fr)}nav button{background:#ebece7;padding:11px 4px}nav button[aria-pressed=true],.cta{background:#193673;color:white}main{display:grid;grid-template-columns:1.15fr 1fr;background:white;border-radius:28px;overflow:hidden;border:1px solid #dce2e3}article{padding:clamp(22px,3vw,46px);display:flex;flex-direction:column;justify-content:center;gap:16px}h2{font-size:clamp(23px,2vw,32px);line-height:1.35}aside{background:#b7e4ff;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:30px 22px 0;min-height:370px}aside:before{content:'';position:absolute;width:120%;height:39%;bottom:-24%;border-radius:50%;background:#91cef5}aside:after{content:'✦';position:absolute;right:13%;top:52%;font-size:42px;color:#ffea72;pointer-events:none}#bubble{width:min(100%,390px);background:white;font-size:21px;font-weight:bold;border-radius:22px;padding:19px 24px;position:relative;text-align:center;z-index:1}#bubble:after{content:'';position:absolute;bottom:-14px;left:45%;border:8px solid transparent;border-top:10px solid white}#pup{background:none;padding:0;width:100%;height:250px;position:relative}canvas{height:100%;width:100%;object-fit:contain}#shop{display:grid;gap:13px}.qty{display:flex;align-items:center;gap:13px}.qty button{padding:4px 14px;font-size:19px}.line{border-top:1px solid #dde4eb;padding-top:12px}.cta{width:100%}.gold{background:#ffeb99;border-radius:15px;padding:13px 17px;font-weight:bold}.result{padding:18px 22px;background:#d9f1e5;border-radius:18px;margin:15px 0;display:flex;align-items:center;gap:18px}.result b{color:#136055;white-space:nowrap}.result span{flex:1}details{border-top:1px solid #ced7db;padding:14px 0}summary{cursor:pointer;font-weight:bold}details p{margin:12px 0}footer{padding:8px 0 28px}#reset{padding:6px 10px;font-size:14px}.bar{height:9px;background:#e6edf3;border-radius:20px;overflow:hidden}.bar i{display:block;background:#239278;height:100%}.badge{color:#146859;font-size:14px;font-weight:bold}.big{font-size:25px}.scratch{height:100px;background:repeating-linear-gradient(-45deg,#234686,#234686 10px,#2e5495 10px,#2e5495 20px);color:white;touch-action:none;font-size:21px}.choice{display:flex;gap:8px;flex-wrap:wrap}.choice button{flex:1;white-space:nowrap}
 @media(max-width:740px){header{padding:12px 0}header b{font-size:18px}header small{font-size:12px}nav{grid-template-columns:repeat(3,1fr);gap:5px;margin:15px 0 10px}nav button{font-size:14px;padding:8px 2px}h1{margin:17px 0 6px}main{display:flex;flex-direction:column-reverse;border-radius:20px}aside{flex-direction:row-reverse;min-height:128px;padding:8px 12px 0 0}#pup{width:36%;height:125px;flex-shrink:0}#bubble{font-size:16px;text-align:left;padding:12px 14px;border-radius:16px}#bubble:after{left:-14px;top:44%;bottom:auto;border:8px solid transparent;border-right-color:white}aside:after{display:none}article{padding:18px;gap:12px}.row{gap:6px}.qty{gap:8px}.qty button{padding:4px 11px}.result{padding:14px;display:block}.result b{display:block;margin-bottom:4px}.result button{margin-top:9px;padding:6px 12px}body{font-size:15px}footer{font-size:12px}.big{font-size:20px}#shop{gap:10px}}
-@media(min-width:741px) and (max-height:820px){header{padding:11px 0}h1{margin:15px 0 4px;font-size:40px}nav{margin:14px 0 12px}article{padding:24px 34px}.result{padding:12px 18px}}@media(max-width:740px){h1{font-size:26px}header small{display:none}.result{margin:9px 0;padding:10px 14px}aside{min-height:112px}#pup{height:108px}}@media(prefers-reduced-motion:no-preference){#pup:hover{transform:scale(1.04)}} </style>
+@media(min-width:741px) and (max-height:820px){header{padding:11px 0}h1{margin:15px 0 4px;font-size:40px}nav{margin:14px 0 12px}article{padding:24px 34px}.result{padding:12px 18px}}@media(max-width:740px){h1{font-size:26px}header small{display:none}.result{margin:9px 0;padding:10px 14px}aside{min-height:112px}#pup{height:108px}}@media(prefers-reduced-motion:no-preference){#pup:hover{transform:scale(1.04)}} [hidden]{display:none!important}
+#routes,#track{display:flex;gap:6px;margin:18px 0 12px}#routes button{flex:1;padding:12px 4px;background:#e9ece8;border-radius:11px}#routes [aria-pressed=true]{background:#193673;color:white}
+#track{align-items:center;margin:10px 0;gap:6px}#track span{color:#53637c;font-size:14px;display:flex;gap:6px;align-items:center}#track span:not(:last-child):after{content:'›';color:#8996ae;margin-right:4px}#track .now{font-weight:bold;color:#11634e}#track button{padding:5px 10px;font-size:14px;margin-left:auto}
+#proofNow{padding:2px 6px 15px;color:#435971;font-size:15px}#proofNow b{color:#166a5c;margin-right:10px}
+#routes+div+nav{margin:10px 0}article{padding:25px 32px}#shop .choice button{white-space:normal;padding:10px}#shop .mini{font-size:14px;background:#eef2f7;border-radius:12px;padding:10px 14px;line-height:1.7;color:#3c5577}
+#shop .numbers{display:flex;align-items:center;justify-content:space-around;text-align:center;background:#f0f5fa;border-radius:16px;padding:12px 0}#shop .numbers strong{display:block;font-size:30px;line-height:1.2}#shop .numbers b{font-size:22px}
+#shop .sel{background:#d5f3e7;box-shadow:inset 0 0 0 2px #278166}#shop button:disabled{opacity:.5}
+#shop .warn{background:#ffecd9;color:#82420f;padding:10px 14px;border-radius:12px}
+#shop .row button{padding:5px 10px}#shop .row b{font-size:16px}
+@media(max-width:740px){#routes{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:10px 0}#routes button{font-size:14px;padding:8px 2px}#routes button:last-child{grid-column:1/-1;padding:5px}#track span{font-size:12px;gap:2px}#track{gap:3px;flex-wrap:wrap}#track button{font-size:12px;padding:4px 7px}article{padding:16px}#shop .row b{font-size:14px}#proofNow{font-size:14px}#shop .choice button{font-size:14px}#shop .numbers strong{font-size:24px}h1{font-size:24px}#shop button{padding:10px 8px}}
+</style>
 <header><b>Bluebay 倍力</b><small>小狗店員　／　互動提案</small><button id="reset" title="重設示範並清除偏好">重設體驗</button></header>
 <h1>逛官網，有小狗店員幫忙</h1>
-<p>選一個情境，試著改數量、領優惠，或讓小狗記得你家養什麼。</p>
+<p>選一段購物流程，跟著按鈕試試看。這裡重現官網實測，不會真的下單或綁定。</p>
+<div id="routes" aria-label="選擇展示流程">
+<button>01　湊免運到結帳</button><button>02　庫存不足</button><button>03　挑規格與收藏</button><button>04　掃碼前後</button><button>偏好、領券等 6 項</button>
+</div>
+<div id="track"></div>
+
 <nav aria-label="展示情境"></nav>
 <main><article><div id="step" class="badge"></div><h2 id="titleQ"></h2><div id="shop"></div></article><aside><div id="bubble" aria-live="polite"></div><button id="pup" aria-label="讓小狗再做一次動作"><canvas id="dog" width="400" height="360"></canvas></button></aside></main>
 <div class="result"><b>預期效果</b><span id="why"></span><button id="next">下一個情境 →</button></div>
-<details><summary>哪些已經在倍力官網試過？</summary>
+<div id="proofNow"></div><details><summary>哪些已經在倍力官網試過？</summary>
 <p><b>購物車和優惠</b>　實測玩具 2 件，小計 $798，運費 $100，還差 $101 免運。加一組 $739 犬糧後，共 2 種、3 件，合計 $1,537。全店贈品差 $1,785，指定犬糧贈品差 $473。單買該犬糧組也免運，所以正式版要用官網顯示的優惠條件。</p>
 <p><b>逛商品到結帳</b>　已測到規格切換、加購成功、修改數量、移除商品和進入結帳填資料頁。點收藏會提示訪客登入。未送出訂單。</p>
 <p><b>LINE 綁定</b>　一次實測中，訪客先取得測試標籤，再用已綁定的 LINE 掃官網原生碼。原會員的 6 個標籤都保留，另增加訪客標籤和綁定標籤，共 8 個。新會員首次綁定仍需測試。</p>
@@ -124,6 +139,77 @@ if($('scratch'))$('scratch').onpointermove=e=>{if(e.buttons)win()}
 }
 function win(){won=true;render('fetch')}
 function checkoutDemo(){$('titleQ').textContent='填寫結帳資料';$('shop').innerHTML='<p>顧客要填寫收件和付款資料了，先收起活動提醒。</p>'+button('回到購物車','render()');$('bubble').textContent='我先休息，讓你安心結帳。';$('why').textContent='進到結帳頁就停止促銷，避免擋住表單。';animate('sleep')}
-$('next').onclick=()=>openPage((page+1)%6);$('reset').onclick=()=>{page=0;toys=2;food=0;paid=won=chat=false;clearPref()};render('hello')
-</script></html>
+let route=-1,stage=0,amount=2,flavour=0,removing=false
+const journeys=[['選商品','看差額','混合購物車','結帳'],['選數量','庫存提醒','加購成功'],['挑規格','收藏','登入提示'],['訪客','貼標','掃碼','會員檔案']]
+const routes=[...$('routes').children]
+routes.forEach((el,i)=>el.onclick=()=>switchTo(i))
+function switchTo(i){
+ route=i;stage=0;amount=2;flavour=0;removing=false
+ routes.forEach((el,j)=>el.setAttribute('aria-pressed',i===j))
+ nav.hidden=i!==4;$('track').hidden=i===4;$('proofNow').hidden=i===4
+ $('next').onclick=()=>i===4?openPage((page+1)%6):switchTo(i+1)
+ if(i===4)openPage(visit?2:0);else drawFlow()
+}
+function jumpTo(i,a='hello'){stage=i;removing=false;drawFlow(a)}
+function drawFlow(a='hello'){
+ const steps=journeys[route],cash=n=>'$'+n.toLocaleString('en-US')
+ let title='',html='',msg='',effect='',proof=''
+ const btn=(s,fn,c='cta')=>button(s,fn,c),row=(l,r)=>'<div class="row"><b>'+l+'</b><span>'+r+'</span></div>',note=s=>'<div class="mini">'+s+'</div>',gold=s=>'<div class="gold">'+s+'</div>',two=(s,fn,t,fn2)=>'<div class="choice">'+btn(s,fn,'')+btn(t,fn2)+'</div>',replay=()=>btn('再試一次','switchTo(route)','')
+ $('track').innerHTML=steps.map((s,i)=>'<span class="'+(i===stage?'now':'')+'">'+(i===stage?'● ':'')+s+'</span>').join('')+(stage?btn('↶ 重來','switchTo(route)',''):'')
+ $('step').textContent='流程預覽　'+(stage+1)+' / '+steps.length+'　·　'+steps[stage]
+ $('next').textContent=route===3?'試試更多互動 →':'換個情境 →'
+ if(route===0){
+ const total=amount*399+(stage>=2?739:0)
+ if(stage===0){
+ title='想買兩個貓薄荷玩具'
+ html=row('可頌麵包玩具','每件 $399')+row('數量','2 件')+row('商品小計','$798')+btn('加入購物車　＋2 件',"jumpTo(1,'fetch')")
+ msg='放進購物車，我來幫你算免運！'
+ effect='等商品真的放進購物車，小狗才跳起來慶祝一次。'
+ proof='同一款買兩件，官網角標顯示 1，明細數量是 2。同一次加購收到兩筆通知，正式版要避免重複回應。'
+ }else if(stage===1){
+ title='兩件玩具，還差 $101 免運'
+ html=row('可頌玩具 × 2','$798')+row('運費','$100')+gold('含運合計 $898')+btn('再加一組 S30 犬糧　＋$739',"jumpTo(2,'fetch')")
+ msg='免運看商品小計，運費不算喔！'
+ effect='直接說明還差多少，也讓顧客知道運費怎麼算。'
+ proof='實測當時門檻是 $899。官網用 $798 計算差額，沒有把運費加進去。'
+ }else if(stage===2){
+ title=amount?'兩種商品，共 '+(amount+1)+' 件':'只剩犬糧，仍然免運'
+ html=(amount?'<div class="row"><b>玩具 × '+amount+'　'+cash(amount*399)+'</b><div class="qty">'+btn(amount===2?'減 1 件':'加 1 件','amount=3-amount;drawFlow()','')+btn('移除','removing=true;drawFlow()','')+'</div></div>':'')+row('S30 犬糧嚐鮮組 × 1','$739')+row('合計・免運',cash(total))+note('全店滿 $3,322 送地墊，差 '+cash(3322-total)+'<br>指定犬糧滿 $1,212 送試吃包，差 $473')
+ if(removing)html+=gold('確定要移除玩具嗎？')+two('取消','removing=false;drawFlow()','確定移除','amount=0;jumpTo(2)')
+ else html+=(amount?'':btn('加回兩件玩具','amount=2;drawFlow()',''))+btn('前往結帳',"jumpTo(3,'sleep')")
+ msg=removing?'等你確認移除，我再更新金額。':amount?'已經免運！試試減少玩具，看看哪個贈品的差額會變。':'這組犬糧本身就免運，不用再湊到 $899。'
+ effect='依每個活動適用的商品算差額，避免推薦了不符合資格的商品。'
+ proof='玩具減一件，全店贈品差額從 $1,785 變成 $2,184。指定犬糧的差額維持 $473。移除玩具後，官網仍顯示組合免運。'
+ }else{
+ title='填寫資料時，先讓小狗休息'
+ html=row('訂單合計　共 '+(amount+1)+' 件',cash(total))+note('① 顧客資料<br>② 收件方式<br>③ 付款方式')+'<small>這裡只預覽，不用填個資，也不會送出訂單。</small>'+btn('回購物車修改','jumpTo(2)')
+ msg='有需要再叫我，我先不打擾你。';a='sleep'
+ effect='顧客填寫資料時收起促銷訊息，避免遮住表單。'
+ proof='已從購物車進入官網的填寫資料頁，能辨識頁面切換。未測付款或訂單完成。小狗休息是設計示意。'
+ }
+ }else if(route===1){
+ title=['想買兩組，庫存只剩一組','沒有加進去，先別慶祝','這次真的加進去了'][stage]
+ html=row('S30 犬糧嚐鮮組','每組 $739')+row('選購數量',stage<2?'2 組':'1 組')+(stage===0?btn('試著加入 2 組','jumpTo(1)'):stage===1?'<div class="warn">只剩 1 組，購物車仍是空的。</div>'+btn('改成 1 組並加入',"jumpTo(2,'fetch')"):gold('購物車　1 組 · $739')+replay())
+ msg=['先確認一下庫存。','只剩一組，要調整數量嗎？','一組已經放進購物車囉！'][stage]
+ effect='不把點擊當成購買成功，讓顧客知道下一步可以怎麼做。'
+ proof='當時選 2 組只看到點擊，沒有成功加購。改成 1 組後，購物車和成功事件才更新。庫存為測試當時的例子。'
+ }else if(route===2){
+ const v=flavour?'紅玉奶茶':'白玉豆腐'
+ title=['想先看看另一種貓砂','想留著下次買','訪客要先登入'][stage]
+ html=row('豆腐砂 2.5 kg',v)+(stage===0?'<div class="choice">'+btn('白玉豆腐','flavour=0;drawFlow()',flavour?'':'sel')+btn('紅玉奶茶','flavour=1;drawFlow()',flavour?'sel':'')+'</div>'+btn('選好這款','jumpTo(1)'):stage===1?btn('加入追蹤清單','jumpTo(2)'):gold('立即登入／註冊')+note('目前還沒有收藏成功。展示頁不會要求帳號密碼。')+btn('先繼續逛逛','switchTo(2)',''))
+ msg=stage===2?'先登入才能收藏喔！還不想登入，也可以繼續逛。':'你選的是'+v+'，每包 2.5 公斤。'
+ effect='跟著顧客選的規格更新介紹，並把需要登入的步驟說清楚。'
+ proof='已實測切換白玉豆腐與紅玉奶茶。未登入訪客點追蹤後會看到登入提示，尚未驗證登入後收藏完成。'
+ }else{
+ title=['第一次來，先逛逛','訪客留下興趣紀錄','用原本綁定的 LINE 掃碼','新紀錄跟著會員回來了'][stage]
+ html=[note('模擬新訪客進入指定活動頁。先前會員檔案已有 6 個標籤。')+btn('略過等待，模擬停留 5 秒','jumpTo(1)'),gold('訪客新增 1 個測試標籤')+note('此時會員檔案仍是 6 個。測試人員先停用貼標規則，避免掃碼後重複觸發。')+btn('打開 LINE 綁定入口','jumpTo(2)'),note('桌機會顯示這次瀏覽專用的 QR Code，手機則開啟綁定連結。這裡不會真的連到 LINE。')+btn('模擬已綁定會員掃碼',"jumpTo(3,'ticket')"),'<div class="numbers"><div><strong>6</strong>掃碼前</div><b>→</b><div><strong>8</strong>掃碼後</div></div>'+note('原本 6 個都保留<br>＋1 個訪客測試標籤　＋1 個官網綁定標籤')+replay()][stage]
+ msg=['想逛什麼？我陪你找。','想收到活動消息，可以從這裡連結 LINE。','這裡示範已經綁過 LINE 的會員。','完成了！原本的會員紀錄也都還在。'][stage]
+ effect='讓行銷同事在會員檔案看到這次互動，日後可以安排更相關的活動。'
+ proof='這是單一既有會員的實測重現。標籤數由後台人工核對，小狗目前無法讀取既有標籤。未驗證首次綁定。'
+ }
+ $('titleQ').textContent=title;$('shop').innerHTML=html;$('bubble').textContent=msg;$('why').textContent=effect;$('proofNow').innerHTML='<b>官網實測</b>'+proof;animate(a)
+}
+$('reset').onclick=()=>{page=0;toys=2;food=0;gift=1;paid=won=chat=false;clearPref();switchTo(0)}
+switchTo(visit?4:0)
 
+</script></html>
