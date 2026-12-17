@@ -4,11 +4,35 @@
 
 .wait{position:absolute;bottom:0;background:#fff;left:0;right:0;font-size:12px;text-align:center;font-weight:bold;padding:3px;color:#14654e}.wait:after{content:'';display:block;height:4px;background:#21aa80;animation:grow 5s linear both;transform-origin:left}.wait.done:after{animation:none}.wait.done{background:#daf9e8}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}.stage:has(.wait) canvas{margin-bottom:23px}.stage:has(.wait) .product{margin-bottom:24px}.stage canvas{transform:scale(1.12);transform-origin:50% 80%}.stage:has(.product) canvas{transform:none}.stage{background-image:radial-gradient(ellipse at 50% 100%,#ffffff6b 0 46%,transparent 47%)}.member .stage{background-image:radial-gradient(ellipse at 50% 100%,#ffffff6b 0 46%,transparent 47%)}.stage:has(.product){background-image:none}
 </style>
-<header><div><strong>Bluebay</strong>　倍力小狗店員</div><nav><a href="#experience">互動展示</a><a href="#studio">專屬後台</a><a href="#budget">成本與成效</a></nav></header>
+<header><div><strong>Bluebay</strong>　倍力小狗店員</div><nav><a href="#experience">互動展示</a><a href="#scenes">行銷情境</a><a href="#studio">專屬後台</a><a href="#budget">成本與成效</a></nav></header>
 <main><section class="lead"><div class="k">互動示範版　／　官網互動行銷提案</div><h1>第一次來幫忙帶路，回來時接著逛。</h1><p>新客少找一步，會員能接續上次的選擇。行銷團隊可以看到哪個入口帶人進商品頁，再決定下一檔要推薦什麼。</p></section>
 <section id="experience"><div class="grid"><article id="guest" class="card"></article><article id="member" class="card member"></article><aside class="system"><div class="top"><h3>系統發生什麼？</h3><button class="minor" id="reset">重來</button></div><small>模擬紀錄 · 最新動作在上方</small><div class="log" id="log" aria-live="polite"></div><footer id="signal"></footer></aside></div>
 <p class="tip">兩邊可分開操作。示範假設同意追蹤，使用虛構會員與訂單，不會寫入 OMI 或送出訂單。手機版可在按鈕下方看最新事件。</p>
-<details><summary>哪些在官網測過？哪些上線前還要確認？</summary><p>已驗證會員稱呼、商品辨識、部分加購訊號，以及既有會員透過指定網址並停留後出現 OMI 標籤，無須再掃碼。前次測試約 30 秒內查到，當時有兩筆同名規則，正式試辦需用單一規則重測。</p><p>匿名訪客能否對回會員要看後續身分綁定。展示將等待時間縮短，正式版只在 CRM 確認後才算貼標成功。未證實能直接讀取所有 OMI 標籤。回訪記憶採同瀏覽器示範，跨裝置需另驗身。</p><p>先確認結帳頁是否允許掛件執行。正式結帳時預設隱藏，下方展示休息動作。只有驗證訂單成立且排除重複後才歡呼，沒有可靠訊號就保持安靜。訂單成立不等同付款完成。</p></details></section>
+<details><summary>哪些在官網測過？哪些上線前還要確認？</summary><p>已驗證會員稱呼、商品辨識、部分加購訊號，以及既有會員透過指定網址並停留後出現 OMI 標籤，無須再掃碼。前次測試約 30 秒內查到，當時有兩筆同名規則，正式試辦需用單一規則重測。</p><p>匿名訪客能否對回會員要看後續身分綁定。展示將等待時間縮短，正式版只在 CRM 確認後才算貼標成功。未證實能直接讀取所有 OMI 標籤。回訪記憶採同瀏覽器示範，跨裝置需另驗身。</p><p>已能辨識進入結帳頁。正式結帳時預設隱藏，下方展示休息動作。只有驗證訂單成立且排除重複後才歡呼，沒有可靠訊號就保持安靜。訂單成立不等同付款完成。</p></details></section>
+<section id="scenes"><div class="k">01　從官網行為安排互動</div>
+<h2>什麼時候出聲，什麼時候讓顧客專心買？</h2>
+<p>先試兩件事。新客進站時，讓他一鍵找到適合的商品。會員回來時，讓他自己決定要不要接著逛。展開各情境，可看見觸發條件、行銷用途和衡量方式。</p>
+<details open><summary>01　第一次逛或尚未登入｜少找一步</summary>
+<p><b>可辨識</b>　首頁與登入狀態。未登入也可能是回訪客，先用中性問候。</p>
+<p><b>互動提案</b>　「今天幫誰挑好吃的？」提供「狗狗試吃」「貓咪主食」「找 LINE 客服」。活動檔期可換成領券入口，點選後直接前往對應頁面。</p>
+<p><b>行銷價值</b>　比較有無導引兩組的商品頁到站率。領券點擊與實際兌換分開看，才能知道哪個入口帶來使用。</p></details>
+<details><summary>02　會員回訪｜接續上次的選擇</summary>
+<p><b>官網實測</b>　登入後可辨識會員編號及稱呼。SHOPLINE 與 OMI 的測試會員編號相符。</p>
+<p><b>互動提案</b>　「小安，歡迎回來！想再看看上次逛的犬糧嗎？」提供「接著逛」「看看新品」。只在同意記憶且身分相符時顯示，登出後停止個人化。瀏覽紀錄無法證明是否已購買。</p>
+<p><b>行銷價值</b>　減少回訪時重新搜尋的步驟。比較一般問候與接續瀏覽兩組的商品重訪率、加購率。</p></details>
+<details><summary>03　看商品、點活動｜找出值得跟進的興趣</summary>
+<p><b>官網實測</b>　可辨識商品及規格。已綁定的測試會員進入指定網址並停留後，能在 OMI 查到新增的興趣標籤。</p>
+<p><b>互動提案</b>　行銷先把商品對應到犬糧、貓砂等分類。活動按鈕點擊、到站、深入瀏覽分開記錄。展示的 5 秒可以調整，也可另做捲動深度條件，後者要另驗證。</p>
+<p><b>行銷價值</b>　區分路過和持續有興趣的人。經同意後，用會員編號整理受眾，選擇部分標籤匯入 OMI，再比較分眾與一般推播的到站率。尚未驗證掛件可直接讀取全部既有標籤。</p></details>
+<details><summary>04　加購、改數量、移除｜讓後續推薦更準確</summary>
+<p><b>GTM 預覽實測</b>　能辨識加購成功、數量增減、直接輸入及整列移除。手機觸控模擬中，白玉豆腐砂從 1 包改為 5 包再改為 2 包，OMI 同步顯示 2 包，紅玉奶茶和抱枕仍各 1 件。</p>
+<p><b>互動提案</b>　加購成功時小狗點頭。修改數量、開啟側欄或確認刪除時收起。顧客移除商品後，站內停止推薦該品。</p>
+<p><b>行銷價值</b>　用成功加購衡量活動帶來的購買意願。分開看加購人數、商品件數和移除率。跨列快速操作以官網最後儲存的結果為準。OMI 商品消失後，LINE 待發提醒是否取消仍需驗證。</p></details>
+<details><summary>05　結帳與訂單成立｜保護結帳流程</summary>
+<p><b>官網實測</b>　可辨識進入結帳頁。此時收起掛件，不讀取收件與付款欄位。若返回購物車，依現有商品繼續。</p>
+<p><b>互動提案</b>　待驗證訂單成立及去重後，再播放一次歡呼並提供訂單查詢。單純進入結帳頁不列為成交。</p>
+<p><b>行銷價值</b>　比較兩組從加購到結帳的比例。成交數以電商訂單核對，確認導引沒有妨礙購買。</p></details>
+<div class="yellow"><b>上線分工｜保留 OMI 追蹤，吉祥物接手入口</b><br>GTM 負責載入官網程式。可先收起原聊天入口，讓吉祥物導向 LINE 客服。綁定時仍須載入原本的綁定元件。整套停載 OMI 時，測試中未送出加購追蹤，也沒有產生動態綁定連結。購物車修正目前只在預覽驗證。</div></section>
 <section id="studio"><div class="k">02　給行銷與營運的專屬後台 · 操作原型</div><h2>換一檔活動，試著自己編一次</h2><p>行銷決定出場時機和說法，營運選素材、看預覽。試試換動作或修改按鈕，再套用到上方展示。</p>
 <div class="panel"><div class="steps"><div><h3>① 建立情境</h3><label>顧客身分<select id="who"><option>新客</option><option>已登入會員</option></select></label><label>出場時機<select id="when"><option>首頁問候</option><option>抵達商品頁</option><option>加入購物車成功</option><option>進入結帳</option><option>訂單成立</option></select></label><small id="rule"></small></div><div><h3>② 選擇動作包</h3><div class="packs" id="packs"></div></div><div><h3>③ 文案與選單</h3><label>問候或提示 · 最多 40 字<textarea rows="2" id="copy" maxlength="40"></textarea></label><label>按鈕文字<input id="cta" maxlength="16"></label><small id="dest"></small></div></div>
 <div class="preview"><canvas width="400" height="360" id="previewDog"></canvas><div><small id="caption"></small><br><b id="say"></b><br><span class="ticket" id="label"></span></div><button class="primary" style="flex:none" id="apply">套用到展示 ↑</button></div><p class="tip" id="feedback">僅修改本頁，重新整理即復原。正式後台規劃保留草稿、核准人、檔期與上一版。</p></div>
